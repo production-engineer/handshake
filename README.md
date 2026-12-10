@@ -176,6 +176,7 @@ These are the same habits any distributed team uses; the only shift is applying 
 - [docs/defect-issue.md](docs/defect-issue.md): example of a defect issue filed by the onboarding agent.
 - [docs/pooling-compute.md](docs/pooling-compute.md): using several machines' compute over a private network, and the tagging mistakes that lock you out.
 - [docs/watching-session-memory.md](docs/watching-session-memory.md): a per-machine watcher that notifies before agent sessions exhaust memory, with a copy-paste script.
+- [docs/antigravity-onboarding.md](docs/antigravity-onboarding.md): mapping Claude Code rules, skills, and MCP servers to Antigravity CLI.
 
 ## License
 
